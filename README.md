@@ -1,7 +1,7 @@
 # Azure Static Site · Terraform + GitHub Actions (keyless)
 
-A static site on **Azure Static Web Apps**, provisioned with **Terraform** and shipped by a
-**GitHub Actions** pipeline that authenticates with **OIDC** — no client secrets, no stored
+A static site on Azure Static Web Apps, provisioned with Terraform and shipped by a
+GitHub Actions pipeline that authenticates with OIDC — no client secrets, no stored
 keys, no long-lived credentials anywhere.
 
 The whole thing runs on the Azure **Free** tier: **$0/month**.
