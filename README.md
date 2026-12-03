@@ -12,7 +12,7 @@ push ──► validate ──► plan ──► apply (saved plan) ──► de
 
 ---
 
-## What this demonstrates
+## What my project demonstrates
 
 - **Infrastructure as Code** with a reusable module, variables, validation rules and outputs.
 - **Remote state** in Azure Storage with native blob-lease locking and versioning.
@@ -265,9 +265,3 @@ certificate automatically — still $0 on the Free tier.
 More detail in [`docs/architecture.md`](docs/architecture.md).
 
 ---
-
-## Before you publish
-
-- [ ] Add a screenshot of a green pipeline run to `docs/` and embed it at the top of this README.
-- [ ] Put the live URL in the repository description (and on your résumé).
-- [ ] Keep Dependabot PRs merged so the pinned provider stays current.
